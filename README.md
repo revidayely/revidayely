@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Revi Dayely 👋
 
-<!--
-**revidayely/revidayely** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Web Developer & Game Developer. I enjoy building interactive web interfaces, practical web apps, and engaging small games.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- **Frontend & Web:** HTML, CSS, JavaScript, TypeScript, React
+- **Backend / Fullstack:** Laravel, Blade
+- **Game & Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+- **[nasi-kuning-berkah](https://github.com/revidayely/nasi-kuning-berkah)** — Sistem website & POS berbasis Laravel untuk manajemen stok harian dan laporan omset.
+- **[Web-React](https://github.com/revidayely/Web-React)** — Eksperimen dan pengembangan antarmuka web menggunakan React.
+- **[Game](https://github.com/revidayely/Game)** — Proyek pengembangan game berbasis TypeScript.
+
+## 📫 Contact
+- Email: revidayelyramadhan@gmail.com
+- Instagram: [@angga_kakap12](https://instagram.com/angga_kakap12)
