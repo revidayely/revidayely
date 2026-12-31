@@ -3,7 +3,7 @@
 Frontend Web Developer & Game Developer. I enjoy building interactive web interfaces, practical web apps, and engaging small games.
 
 ## 🛠️ Tech Stack
-- **Frontend & Web:** HTML, CSS, JavaScript, TypeScript, React
+- **Frontend & Web:** HTML, CSS, JavaScript, TypeScript, React, Next
 - **Backend / Fullstack:** Laravel, Blade
 - **Game & Tools:** Git, GitHub, VS Code
 
